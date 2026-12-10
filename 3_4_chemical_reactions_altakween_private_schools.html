@@ -1,0 +1,2654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3.4 Chemical reactions | Altakween Private Schools</title>
+  <style>
+    /* =========================================================================
+       ZERO-DEPENDENCY MODERN SCIENTIFIC DESIGN SYSTEM — ALTAKWEEN PRIVATE SCHOOLS
+    ========================================================================= */
+    :root {
+      --slate-950: #020617;
+      --slate-900: #0f172a;
+      --slate-800: #1e293b;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-400: #94a3b8;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --slate-50: #f8fafc;
+      --teal-900: #134e4a;
+      --teal-800: #115e59;
+      --teal-700: #0f766e;
+      --teal-100: #ccfbf1;
+      --teal-50: #f0fdfa;
+      --rust-900: #7c2d12;
+      --rust-800: #9a3412;
+      --rust-700: #c2410c;
+      --rust-600: #ea580c;
+      --rust-100: #ffedd5;
+      --rust-50: #fff7ed;
+      --amber-800: #92400e;
+      --amber-600: #d97706;
+      --amber-500: #f59e0b;
+      --amber-100: #fef3c7;
+      --amber-50: #fffbeb;
+      --cyan-800: #155e75;
+      --cyan-700: #0e7490;
+      --cyan-600: #0891b2;
+      --cyan-100: #cffafe;
+      --cyan-50: #ecfeff;
+      --emerald-800: #065f46;
+      --emerald-700: #047857;
+      --emerald-600: #059669;
+      --emerald-100: #d1fae5;
+      --emerald-50: #ecfdf5;
+      --rose-700: #be123c;
+      --rose-100: #ffe4e6;
+      --rose-50: #fff1f2;
+      --white: #ffffff;
+      --radius-xl: 20px;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 10px 26px rgba(15, 23, 42, 0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f4f7fa;
+      background-image: radial-gradient(rgba(194, 65, 12, 0.12) 1.25px, transparent 1.25px);
+      background-size: 22px 22px;
+      color: var(--slate-900);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    /* Sticky Top Header */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--rust-100);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 16px;
+      width: 100%;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--slate-900), var(--rust-700));
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .badge-slate { background: var(--slate-800); color: var(--white); }
+    .badge-teal { background: var(--teal-100); color: var(--teal-900); }
+    .badge-rust { background: var(--rust-100); color: var(--rust-900); }
+    .badge-amber { background: var(--amber-100); color: var(--amber-800); }
+    .badge-cyan { background: var(--cyan-100); color: var(--cyan-800); }
+    .badge-emerald { background: var(--emerald-100); color: var(--emerald-800); }
+
+    .app-title {
+      font-size: clamp(1.1rem, 2.5vw, 1.45rem);
+      font-weight: 800;
+      color: var(--slate-900);
+      line-height: 1.2;
+    }
+
+    .hud-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-left: auto;
+    }
+
+    .progress-box {
+      background: var(--slate-100);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 6px 12px;
+      min-width: 152px;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--slate-600);
+      margin-bottom: 4px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      background: var(--slate-200);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--teal-700), var(--rust-600));
+      transition: width 0.3s ease;
+    }
+
+    .xp-pill {
+      background: linear-gradient(135deg, var(--slate-900), var(--rust-800));
+      color: var(--white);
+      padding: 7px 14px;
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    /* Navigation Tabs */
+    .tab-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+    }
+
+    .tab-btn {
+      border: 2px solid var(--slate-200);
+      background: var(--white);
+      color: var(--slate-700);
+      padding: 9px 15px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--rust-700);
+      background: var(--rust-50);
+    }
+
+    .tab-btn.active {
+      background: var(--slate-900);
+      border-color: var(--slate-900);
+      color: var(--white);
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.25);
+    }
+
+    /* Main Layout */
+    .main-area {
+      flex: 1;
+      padding: 20px 0 36px;
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--white);
+      border: 2px solid var(--slate-200);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      margin-bottom: 22px;
+    }
+
+    .card-header {
+      padding: 16px 20px;
+      color: var(--white);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .bg-slate-teal { background: linear-gradient(135deg, var(--slate-900), var(--teal-800)); }
+    .bg-rust-lab { background: linear-gradient(135deg, var(--rust-900), var(--rust-600)); }
+    .bg-amber-choco { background: linear-gradient(135deg, #451a03, #92400e); }
+    .bg-cyan-coast { background: linear-gradient(135deg, var(--cyan-800), var(--teal-700)); }
+    .bg-emerald-lab { background: linear-gradient(135deg, var(--emerald-800), var(--emerald-600)); }
+
+    .card-eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 2px 9px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      font-weight: 800;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 15px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 700;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--teal-700);
+      color: var(--white);
+      box-shadow: 0 3px 0 var(--teal-900);
+    }
+    .btn-primary:hover:not(:disabled) { background: var(--teal-800); transform: translateY(-1px); }
+
+    .btn-rust {
+      background: var(--rust-600);
+      color: var(--white);
+      box-shadow: 0 3px 0 var(--rust-900);
+    }
+    .btn-rust:hover:not(:disabled) { background: var(--rust-700); transform: translateY(-1px); }
+
+    .btn-amber {
+      background: var(--amber-500);
+      color: var(--slate-950);
+      box-shadow: 0 3px 0 var(--amber-800);
+    }
+    .btn-amber:hover:not(:disabled) { background: #fbbf24; transform: translateY(-1px); }
+
+    .btn-cyan {
+      background: var(--cyan-600);
+      color: var(--white);
+      box-shadow: 0 3px 0 var(--cyan-800);
+    }
+    .btn-cyan:hover:not(:disabled) { background: var(--cyan-700); transform: translateY(-1px); }
+
+    .btn-emerald {
+      background: var(--emerald-600);
+      color: var(--white);
+      box-shadow: 0 3px 0 var(--emerald-800);
+    }
+    .btn-emerald:hover:not(:disabled) { background: var(--emerald-700); transform: translateY(-1px); }
+
+    .btn-outline {
+      background: var(--white);
+      border-color: var(--slate-300);
+      color: var(--slate-800);
+    }
+    .btn-outline:hover:not(:disabled) {
+      border-color: var(--rust-700);
+      background: var(--rust-50);
+    }
+
+    .btn-outline.selected {
+      background: var(--rust-100);
+      border-color: var(--rust-700);
+      color: var(--rust-900);
+    }
+
+    .btn-danger-outline {
+      background: var(--rose-50);
+      border-color: #fda4af;
+      color: var(--rose-700);
+      padding: 7px 12px;
+      font-size: 12px;
+    }
+    .btn-danger-outline:hover { background: var(--rose-100); }
+
+    /* Sub-panels & Callouts */
+    .sub-box {
+      background: var(--slate-50);
+      border: 1.5px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+    }
+
+    .sub-box-rust { background: var(--rust-50); border-color: #fed7aa; }
+    .sub-box-amber { background: var(--amber-50); border-color: #fde68a; }
+    .sub-box-cyan { background: var(--cyan-50); border-color: #a5f3fc; }
+    .sub-box-teal { background: var(--teal-50); border-color: #99f6e4; }
+    .sub-box-emerald { background: var(--emerald-50); border-color: #a7f3d0; }
+    .sub-box-rose { background: var(--rose-50); border-color: #fecdd3; }
+
+    /* Canvases & SVG Stages */
+    .canvas-stage-dark {
+      width: 100%;
+      height: 290px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid var(--slate-800);
+      background: #0b1629;
+      position: relative;
+    }
+
+    .canvas-stage-light {
+      width: 100%;
+      height: 290px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid var(--slate-300);
+      background: var(--white);
+      position: relative;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Sliders & Inputs */
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--rust-600);
+      cursor: pointer;
+      height: 8px;
+    }
+
+    input[type="text"], textarea {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--slate-300);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--slate-900);
+      background: var(--white);
+    }
+
+    input[type="text"]:focus, textarea:focus {
+      outline: none;
+      border-color: var(--rust-700);
+      box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.15);
+    }
+
+    /* Checklist */
+    .goal-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 11px;
+      border-radius: var(--radius-md);
+      background: var(--white);
+      border: 1.5px solid #99f6e4;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.14s ease;
+    }
+
+    .goal-item:hover { background: var(--teal-50); }
+    .goal-item.checked {
+      background: var(--emerald-50);
+      border-color: #6ee7b7;
+      color: var(--emerald-800);
+    }
+
+    /* Reaction Equation Strip */
+    .reaction-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: var(--radius-lg);
+      background: var(--rust-50);
+      border: 2px solid #fdba74;
+      font-weight: 800;
+      font-size: 13.5px;
+      color: var(--rust-900);
+    }
+
+    /* Toast */
+    .toast-banner {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 100;
+      background: var(--slate-900);
+      color: var(--white);
+      border-left: 4px solid var(--rust-600);
+      padding: 11px 16px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.24);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+
+    .toast-banner.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    .app-footer {
+      background: var(--white);
+      border-top: 1.5px solid var(--rust-100);
+      padding: 14px 16px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--slate-600);
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      .tab-panel { display: block !important; }
+      body { background: #fff !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       STICKY HEADER — ALTAKWEEN PRIVATE SCHOOLS BRANDING & HUD
+  ========================================================================== -->
+  <header class="app-header no-print">
+    <div class="container">
+      <div class="header-top">
+        <div class="brand-group">
+          <div class="brand-icon" aria-hidden="true">
+            <!-- Inline SVG Chemical Reaction & Rust Spark Icon -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 3h6M10 3v5l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3" stroke="#fdba74"></path>
+              <circle cx="10" cy="15" r="1.2" fill="#fb923c" stroke="none"></circle>
+              <circle cx="14" cy="13" r="1.2" fill="#38bdf8" stroke="none"></circle>
+              <circle cx="13" cy="17" r="1.5" fill="#fbbf24" stroke="none"></circle>
+            </svg>
+          </div>
+          <div>
+            <div class="badges-row">
+              <span class="badge badge-slate">Altakween Private Schools</span>
+              <span class="badge badge-rust" dir="rtl">مدارس التكوين الخاصة</span>
+              <span class="badge badge-teal">Grade 4/5 Science &amp; TIMSS Lab</span>
+            </div>
+            <h1 class="app-title">&gt; 3.4 Chemical reactions <span style="font-weight:600;color:#475569;font-size:0.85em;">(Cambridge Primary Science • Pages 63–66)</span></h1>
+          </div>
+        </div>
+
+        <div class="hud-controls">
+          <div class="progress-box">
+            <div class="progress-meta">
+              <span>Lab Mastery</span>
+              <span id="progress-pct" class="mono">0%</span>
+            </div>
+            <div class="progress-track">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="xp-pill" title="Earned Science XP">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <span id="xp-display" class="mono">0 XP</span>
+          </div>
+
+          <button type="button" id="btn-reset-all" class="btn btn-danger-outline">
+            Reset Lab
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 Interactive Navigation Tabs -->
+      <nav class="tab-bar" aria-label="Lesson 3.4 Lab Modules">
+        <button type="button" class="tab-btn active" data-tab="tab-1">
+          Tab 1: Chocolate Warm-Up &amp; Making New Substances (Pages 63–64)
+        </button>
+        <button type="button" class="tab-btn" data-tab="tab-2">
+          Tab 2: Think Like a Scientist: Rust Investigation (Page 65)
+        </button>
+        <button type="button" class="tab-btn" data-tab="tab-3">
+          Tab 3: Rust Prevention Engineering &amp; Oman Environment (Page 66)
+        </button>
+        <button type="button" class="tab-btn" data-tab="tab-4">
+          Tab 4: TIMSS Challenge Arena &amp; Certificate
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <!-- =========================================================================
+       MAIN STUDIO WORKSPACE
+  ========================================================================== -->
+  <main class="main-area">
+    <div class="container">
+
+      <!-- =====================================================================
+           TAB 1: CHOCOLATE WARM-UP & MAKING NEW SUBSTANCES (PAGES 63–64)
+      ====================================================================== -->
+      <section id="tab-1" class="tab-panel active">
+        <!-- Row 1: 6-Goal Checklist + 3 Vocabulary Flashcards -->
+        <div class="grid-2">
+          <!-- "We are going to..." 6-goal interactive checklist -->
+          <div class="card">
+            <div class="card-header bg-slate-teal">
+              <div>
+                <span class="card-eyebrow">Page 63 • Learning Objectives</span>
+                <h2 class="card-title">"We are going to..." 6-Goal Checklist</h2>
+              </div>
+              <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;" id="goals-counter">0 / 6 Checked</span>
+            </div>
+            <div class="card-body">
+              <p style="font-size:13px;color:var(--slate-600);margin-bottom:10px;">
+                Check off each learning objective from page 63 as you investigate chemical reactions:
+              </p>
+              <div id="goals-list" style="display:flex;flex-direction:column;gap:7px;"></div>
+            </div>
+          </div>
+
+          <!-- 3 Vocabulary Flashcards with Web Speech Pronunciation -->
+          <div class="card">
+            <div class="card-header bg-rust-lab">
+              <div>
+                <span class="card-eyebrow">Page 63 • Key Words</span>
+                <h2 class="card-title">3 Vocabulary Flashcards</h2>
+              </div>
+              <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;" id="vocab-counter">1 / 3 Explored</span>
+            </div>
+            <div class="card-body">
+              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;" id="vocab-buttons"></div>
+              <div class="sub-box sub-box-rust">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+                  <strong id="vocab-title" style="font-size:20px;color:var(--rust-900);">chemical reaction</strong>
+                  <div style="display:flex;gap:6px;">
+                    <button type="button" class="btn btn-outline" id="btn-reveal-vocab" style="padding:6px 11px;font-size:12px;">
+                      Toggle Definition
+                    </button>
+                    <button type="button" class="btn btn-rust" id="btn-speak-vocab" style="padding:6px 11px;font-size:12px;">
+                      Pronounce
+                    </button>
+                  </div>
+                </div>
+                <div id="vocab-def-panel">
+                  <p id="vocab-def" style="font-size:13.5px;color:var(--slate-900);margin-bottom:8px;"></p>
+                  <div id="vocab-ex" style="font-size:12.5px;color:var(--slate-700);background:#fff;padding:8px 10px;border-radius:8px;border:1px solid #fed7aa;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: "Getting started" Interactive Chocolate & Nuts Simulator (Page 63) -->
+        <div class="card">
+          <div class="card-header bg-amber-choco">
+            <div>
+              <span class="card-eyebrow">Page 63 • Getting Started Warm-Up</span>
+              <h2 class="card-title">Interactive Chocolate &amp; Nuts Physical Change Simulator</h2>
+            </div>
+            <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;" id="choco-q-counter">0 / 5 Questions Answered</span>
+          </div>
+          <div class="card-body">
+            <div class="grid-2" style="align-items:start;">
+              <div>
+                <div class="canvas-stage-light" style="height:280px;">
+                  <canvas id="chocolate-canvas"></canvas>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+                  <button type="button" class="btn btn-amber" id="btn-choco-heat">1. Heat Chocolate (Melt)</button>
+                  <button type="button" class="btn btn-cyan" id="btn-choco-cool">2. Cool Chocolate (Solidify)</button>
+                  <button type="button" class="btn btn-outline" id="btn-choco-nuts">3. Mix Nuts In</button>
+                  <button type="button" class="btn btn-emerald" id="btn-choco-separate">4. Pick / Strain Out Nuts</button>
+                </div>
+                <div id="choco-status-banner" class="sub-box sub-box-amber" style="margin-top:10px;font-size:13px;font-weight:700;color:var(--amber-800);">
+                  Current State: Solid Chocolate Bar + Separate Bowl of Nuts. No new substance has formed!
+                </div>
+              </div>
+
+              <!-- Getting Started Questions 1, 2, 3, 4a, 4b -->
+              <div style="display:flex;flex-direction:column;gap:10px;" id="choco-questions-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3: "Making new substances" Interactive Reaction Bench (Page 64) -->
+        <div class="card">
+          <div class="card-header bg-rust-lab">
+            <div>
+              <span class="card-eyebrow">Page 64 • Making New Substances</span>
+              <h2 class="card-title">Interactive Chemical Reaction Bench (3 Everyday Reactions)</h2>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;">
+              <button type="button" class="btn btn-amber" data-rx="concrete">A: Mixing Concrete</button>
+              <button type="button" class="btn btn-outline" data-rx="wood">B: Burning Wood</button>
+              <button type="button" class="btn btn-outline" data-rx="rust">C: Rusting Metal</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="grid-2" style="align-items:center;">
+              <div>
+                <div class="canvas-stage-dark" style="height:275px;">
+                  <canvas id="reaction-bench-canvas"></canvas>
+                </div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                  <h3 id="rx-title" style="font-size:18px;font-weight:800;color:var(--rust-900);">Reaction A: Mixing Concrete</h3>
+                  <button type="button" class="btn btn-rust" id="btn-trigger-rx">React Substances Together!</button>
+                </div>
+
+                <div id="rx-equation" class="reaction-strip">
+                  <span>cement powder + sand + water + limestone</span>
+                  <span>—[ react ]→</span>
+                  <span>hard solid concrete (NEW SUBSTANCE)</span>
+                </div>
+
+                <p id="rx-description" style="font-size:13.5px;color:var(--slate-800);">
+                  When builders mix cement powder with sand, water, and limestone, the substances react together to form a brand-new hard material called <strong>concrete</strong>. It is not possible to turn concrete back into the substances that made it!
+                </p>
+
+                <div class="sub-box sub-box-emerald" style="font-size:12.5px;font-weight:700;color:var(--emerald-800);">
+                  Key Evidence of a Chemical Reaction: A <strong>new substance</strong> forms, and it is usually <strong>not possible to turn it back</strong> into the starting substances!
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Physical Process vs. Chemical Reaction Sorting Challenge (6 Everyday Changes) -->
+            <div class="sub-box" style="margin-top:18px;">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+                <div>
+                  <strong style="font-size:15px;color:var(--slate-900);">Sorting Challenge: Physical Process vs. Chemical Reaction (6 Changes)</strong>
+                  <p style="font-size:12.5px;color:var(--slate-600);">Classify each everyday change based on whether a NEW substance forms or the substance stays the same:</p>
+                </div>
+                <span class="badge badge-teal" id="sort-counter">0 / 6 Classified</span>
+              </div>
+              <div class="grid-3" id="sorting-cards-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           TAB 2: THINK LIKE A SCIENTIST — RUST INVESTIGATION (PAGE 65)
+      ====================================================================== -->
+      <section id="tab-2" class="tab-panel">
+        <div class="card">
+          <div class="card-header bg-slate-teal">
+            <div>
+              <span class="card-eyebrow">Page 65 • Think Like a Scientist</span>
+              <h2 class="card-title">Which Substances React to Form Rust? (3-Jar Investigation)</h2>
+            </div>
+            <span class="badge mono" style="background:rgba(255,255,255,0.2);color:#fff;font-size:13px;padding:4px 12px;" id="jar-day-badge">
+              Timeline: Day 0 (Setup)
+            </span>
+          </div>
+
+          <div class="card-body">
+            <!-- Step 1: Checkable Equipment List -->
+            <div class="sub-box sub-box-teal" style="margin-bottom:16px;">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+                <strong style="font-size:13.5px;color:var(--teal-900);">You will need (Check each item before setting up):</strong>
+                <span class="badge badge-teal" id="equip-counter">0 / 4 Checked</span>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;" id="rust-equip-list"></div>
+            </div>
+
+            <!-- Step 2: Interactive 3-Jar Setup Builder + Prediction Lock + Time-Lapse Slider -->
+            <div class="grid-2" style="align-items:start;">
+              <div>
+                <div class="canvas-stage-light" style="height:310px;">
+                  <canvas id="rust-jars-canvas"></canvas>
+                </div>
+
+                <!-- Day 0 -> Day 2 -> Day 4 Time-Lapse Slider -->
+                <div class="sub-box sub-box-rust" style="margin-top:12px;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                    <label for="rust-day-slider" style="font-size:13.5px;font-weight:800;color:var(--rust-900);">
+                      Observation Time-Lapse Slider (Day 0 → Day 2 → Day 4):
+                    </label>
+                    <span id="rust-day-label" class="badge badge-rust mono">Day 0</span>
+                  </div>
+                  <input type="range" id="rust-day-slider" min="0" max="4" value="0" step="1" disabled />
+                  <div style="display:flex;justify-content:space-between;font-size:11.5px;font-weight:700;color:var(--slate-600);margin-top:4px;">
+                    <span>Day 0 (Start)</span>
+                    <span>Day 2 (Textbook Check)</span>
+                    <span>Day 4 (2 More Days — Q2b)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Setup Controls + Predictions -->
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div class="sub-box">
+                  <div style="font-size:12.5px;font-weight:800;color:var(--slate-800);text-transform:uppercase;margin-bottom:8px;">
+                    Step 1: Build the 3-Jar Investigation Setup
+                  </div>
+                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                    <button type="button" class="btn btn-outline" id="btn-setup-wool">1. Put Wire Wool in Jars</button>
+                    <button type="button" class="btn btn-outline" id="btn-setup-labels">2. Label Jars 1, 2 &amp; 3</button>
+                    <button type="button" class="btn btn-outline" id="btn-setup-water1">3. Jar 1: Partial Water (Open)</button>
+                    <button type="button" class="btn btn-outline" id="btn-setup-water2lid">4. Jar 2: Full Water + Pink Lid</button>
+                  </div>
+                  <p id="setup-status-text" style="font-size:12.5px;font-weight:700;color:var(--teal-800);margin-top:8px;">
+                    Complete all 4 setup steps above (Jar 3 stays dry and open to the air) to unlock the Day 0 → Day 4 Time-Lapse!
+                  </p>
+                </div>
+
+                <!-- Prediction Lock for all 3 Jars -->
+                <div class="sub-box sub-box-amber">
+                  <div style="font-size:12.5px;font-weight:800;color:var(--amber-800);text-transform:uppercase;margin-bottom:6px;">
+                    Step 2: Lock Your Prediction Before Observing Day 2
+                  </div>
+                  <p style="font-size:12.5px;font-weight:700;margin-bottom:8px;">Which jar(s) do you predict will form reddish-brown rust?</p>
+                  <div style="display:flex;flex-direction:column;gap:6px;">
+                    <button type="button" class="btn btn-outline" data-jarpred="jar1" style="justify-content:flex-start;text-align:left;">
+                      A. Jar 1 only — because the wire wool touches BOTH water and air!
+                    </button>
+                    <button type="button" class="btn btn-outline" data-jarpred="jar2" style="justify-content:flex-start;text-align:left;">
+                      B. Jar 2 only — because it has the most water and a lid.
+                    </button>
+                    <button type="button" class="btn btn-outline" data-jarpred="jar3" style="justify-content:flex-start;text-align:left;">
+                      C. Jar 3 only — because dry air alone rusts metal fastest.
+                    </button>
+                  </div>
+                  <p id="jar-pred-feedback" style="font-size:12.5px;font-weight:700;margin-top:8px;color:var(--amber-800);"></p>
+                </div>
+
+                <!-- Interactive Observation Sketch Notes -->
+                <div class="sub-box sub-box-cyan">
+                  <strong style="font-size:13px;color:var(--cyan-800);">Observation Sketch Notes (Page 65):</strong>
+                  <p id="jar-obs-notes" style="font-size:12.5px;color:var(--slate-800);margin-top:4px;">
+                    • <strong>Jar 1 (Water + Air):</strong> Ready for observation.<br />
+                    • <strong>Jar 2 (Water only, Sealed Lid):</strong> Ready for observation.<br />
+                    • <strong>Jar 3 (Dry Air only, Open):</strong> Ready for observation.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- All Page 65 Questions (1a, 1b, 2a, 2b, 3, 4) -->
+        <div class="card">
+          <div class="card-header bg-rust-lab">
+            <div>
+              <span class="card-eyebrow">Page 65 • Investigation Questions</span>
+              <h2 class="card-title">All Textbook Questions (1a, 1b, 2a, 2b, 3 &amp; 4)</h2>
+            </div>
+            <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;" id="p65-counter">0 / 6 Answered</span>
+          </div>
+          <div class="card-body">
+            <div class="grid-2" id="page65-questions-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           TAB 3: RUST PREVENTION ENGINEERING & OMAN ENVIRONMENT (PAGE 66)
+      ====================================================================== -->
+      <section id="tab-3" class="tab-panel">
+        <div class="card">
+          <div class="card-header bg-cyan-coast">
+            <div>
+              <span class="card-eyebrow">Page 66 • Activity: How Can We Prevent Rusting?</span>
+              <h2 class="card-title">Rust Shield Engineering Simulator — Coastal Oman &amp; Barka Lab</h2>
+            </div>
+            <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;" id="shield-tested-badge">0 / 5 Shields Tested</span>
+          </div>
+
+          <div class="card-body">
+            <!-- Structure Selector & Protection Shield Selector -->
+            <div class="grid-2" style="margin-bottom:16px;">
+              <div class="sub-box">
+                <div style="font-size:12.5px;font-weight:800;color:var(--slate-700);text-transform:uppercase;margin-bottom:8px;">
+                  1. Choose Metal Structure in Barka / Coastal Oman:
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                  <button type="button" class="btn btn-cyan" data-struct="car">Car Body</button>
+                  <button type="button" class="btn btn-outline" data-struct="bridge">Coastal Bridge</button>
+                  <button type="button" class="btn btn-outline" data-struct="gate">School / Home Metal Gate</button>
+                </div>
+              </div>
+
+              <div class="sub-box sub-box-teal">
+                <div style="font-size:12.5px;font-weight:800;color:var(--teal-900);text-transform:uppercase;margin-bottom:8px;">
+                  2. Apply a Rust Prevention Method (Blocks Water &amp; Air):
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:7px;" id="shield-buttons"></div>
+              </div>
+            </div>
+
+            <!-- Interactive Engineering Canvas + Scientific Analysis -->
+            <div class="grid-2" style="align-items:center;">
+              <div>
+                <div class="canvas-stage-light" style="height:285px;">
+                  <canvas id="shield-canvas"></canvas>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div class="sub-box sub-box-cyan">
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                    <strong id="shield-title" style="font-size:17px;color:var(--cyan-800);">Unprotected Bare Iron Metal</strong>
+                    <span id="shield-status-pill" class="badge badge-rust">High Rust Risk!</span>
+                  </div>
+                  <p id="shield-desc" style="font-size:13.5px;color:var(--slate-800);">
+                    Without a protective barrier, humid sea air from the Gulf of Oman and rainwater touch the iron surface directly. Iron reacts with water and air to form weak, flaky reddish-brown rust.
+                  </p>
+                </div>
+
+                <div class="sub-box sub-box-emerald">
+                  <strong style="font-size:13.5px;color:var(--emerald-800);">How Does This Engineering Method Stop Rust?</strong>
+                  <p id="shield-science" style="font-size:13px;color:var(--slate-800);margin-top:4px;">
+                    To prevent rusting, engineers must stop <strong>water</strong> and <strong>air (oxygen)</strong> from touching the iron! Select any of the 5 protection shields above to test how it protects structures in Barka and across Oman.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Local Environment Impact Builder & Class Presentation Card Generator (Page 66) -->
+        <div class="card">
+          <div class="card-header bg-emerald-lab">
+            <div>
+              <span class="card-eyebrow">Page 66 • Local Environment &amp; Class Presentation</span>
+              <h2 class="card-title">How Preventing Rust Helps Our Local Environment in Barka &amp; Oman</h2>
+            </div>
+            <button type="button" class="btn btn-amber" id="btn-generate-slide">Generate Class Presentation Card</button>
+          </div>
+          <div class="card-body">
+            <div class="grid-2" style="align-items:start;">
+              <div class="sub-box">
+                <p style="font-size:13.5px;font-weight:800;margin-bottom:8px;">
+                  Select the environmental benefits of preventing rust in our local area (Page 66):
+                </p>
+                <div id="env-benefits-list" style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;"></div>
+                <label for="env-custom-note" style="display:block;font-size:12px;font-weight:800;margin-bottom:4px;">
+                  Add Your Local Observation (e.g., Barka Corniche, school gates, cars):
+                </label>
+                <input type="text" id="env-custom-note" placeholder="e.g., Painting metal gates and coastal bridges in Barka keeps them strong and reduces metal waste." />
+              </div>
+
+              <!-- Generated Class Presentation Card -->
+              <div style="background:linear-gradient(135deg,#0f172a,#134e4a);color:#fff;border-radius:18px;padding:20px;border:2px solid #34d399;box-shadow:var(--shadow-md);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                  <span class="badge badge-emerald">Class Presentation Summary Card</span>
+                  <span style="font-size:12px;color:#99f6e4;font-weight:700;">Altakween Private Schools</span>
+                </div>
+                <h3 style="font-size:18px;font-weight:800;color:#fde047;margin-bottom:10px;">
+                  Stopping Rust &amp; Protecting Our Environment
+                </h3>
+                <div id="presentation-output" style="font-size:13px;color:#f1f5f9;line-height:1.6;">
+                  Select environmental benefits on the left and click <strong>"Generate Class Presentation Card"</strong> to build your presentation talking points!
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           TAB 4: TIMSS CHALLENGE ARENA & CERTIFICATE
+      ====================================================================== -->
+      <section id="tab-4" class="tab-panel">
+        <!-- 6-Question Multi-Tier TIMSS Assessment -->
+        <div class="card">
+          <div class="card-header bg-rust-lab">
+            <div>
+              <span class="card-eyebrow">Grade 4/5 Science &amp; TIMSS Assessment</span>
+              <h2 class="card-title">6-Question Multi-Tier TIMSS Assessment</h2>
+            </div>
+            <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;" id="quiz-score-badge">Score: 0 / 6</span>
+          </div>
+          <div class="card-body">
+            <div class="grid-2" id="timss-quiz-grid"></div>
+          </div>
+        </div>
+
+        <!-- Traffic-Light Self-Assessment & Printable Certificate -->
+        <div class="card">
+          <div class="card-header bg-slate-teal">
+            <div>
+              <span class="card-eyebrow">Lesson 3.4 Self-Reflection &amp; Award</span>
+              <h2 class="card-title">"How Am I Doing?" Self-Assessment &amp; Junior Chemical Scientist Certificate</h2>
+            </div>
+            <button type="button" class="btn btn-amber no-print" id="btn-print-cert">Print / Save Certificate</button>
+          </div>
+          <div class="card-body">
+            <div class="grid-2" style="align-items:start;">
+              <div class="sub-box">
+                <h3 style="font-size:15.5px;font-weight:800;margin-bottom:6px;">
+                  How well can I explain chemical reactions, rusting, and rust prevention?
+                </h3>
+                <p style="font-size:12.5px;color:var(--slate-600);margin-bottom:12px;">
+                  Choose a traffic-light card to record your reflection:
+                </p>
+                <div style="display:flex;flex-direction:column;gap:10px;">
+                  <button type="button" class="btn btn-outline" data-tl="green" style="justify-content:flex-start;background:#ecfdf5;border-color:#34d399;color:#065f46;padding:12px 14px;">
+                    <span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#16a34a;"></span>
+                    I get it! I can even explain chemical reactions and rusting to others.
+                  </button>
+                  <button type="button" class="btn btn-outline" data-tl="yellow" style="justify-content:flex-start;background:#fefce8;border-color:#facc15;color:#854d0e;padding:12px 14px;">
+                    <span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#eab308;"></span>
+                    I need a little more help.
+                  </button>
+                  <button type="button" class="btn btn-outline" data-tl="red" style="justify-content:flex-start;background:#fff1f2;border-color:#fb7185;color:#9f1239;padding:12px 14px;">
+                    <span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#dc2626;"></span>
+                    I don't get it. I need a lot of help.
+                  </button>
+                </div>
+                <div id="tl-status" style="margin-top:12px;font-size:13px;font-weight:700;color:var(--teal-900);background:var(--teal-50);padding:10px 12px;border-radius:10px;border:1px solid #99f6e4;">
+                  Click one of the three traffic-light cards above to record your progress.
+                </div>
+              </div>
+
+              <!-- Printable / Downloadable Junior Chemical Scientist Certificate -->
+              <div>
+                <div class="grid-2 no-print" style="margin-bottom:12px;">
+                  <div>
+                    <label for="cert-name-input" style="display:block;font-size:11.5px;font-weight:800;margin-bottom:3px;">Student Full Name</label>
+                    <input type="text" id="cert-name-input" placeholder="Enter student name..." />
+                  </div>
+                  <div>
+                    <label for="cert-grade-input" style="display:block;font-size:11.5px;font-weight:800;margin-bottom:3px;">Class / Section</label>
+                    <input type="text" id="cert-grade-input" placeholder="e.g. Grade 4A" />
+                  </div>
+                </div>
+
+                <div style="background:linear-gradient(135deg,#0f172a,#7c2d12,#0f766e);color:#fff;border:3px solid #fbbf24;border-radius:20px;padding:22px;box-shadow:var(--shadow-md);">
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                    <span style="font-size:11px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fde047;">Altakween Private Schools</span>
+                    <span style="font-size:13px;font-weight:800;color:#fed7aa;" dir="rtl">مدارس التكوين الخاصة</span>
+                  </div>
+                  <div style="font-size:20px;font-weight:800;margin-bottom:6px;">Junior Chemical Scientist Certificate</div>
+                  <p style="font-size:13px;color:#ffedd5;margin-bottom:14px;">
+                    This certifies that <strong id="cert-out-name" style="color:#fde047;text-decoration:underline;">Altakween Young Scientist</strong> (<span id="cert-out-grade">Grade 4/5</span>) has successfully mastered <strong>Cambridge Primary Science Lesson 3.4: Chemical reactions</strong> (Pages 63–66).
+                  </p>
+                  <div style="border-top:1px solid rgba(255,255,255,0.22);padding-top:10px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;">
+                    <span>Quiz: <strong id="cert-out-quiz">0 / 6</strong></span>
+                    <span>Date: <strong id="cert-out-date"></strong></span>
+                    <span class="mono" style="color:#fde047;font-weight:800;">XP: <span id="cert-out-xp">0 XP</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="app-footer no-print">
+    <strong>Altakween Private Schools (مدارس التكوين الخاصة)</strong> • Cambridge Primary Science Grade 4/5 • Lesson 3.4: Chemical reactions (Pages 63–66)
+  </footer>
+
+  <!-- =========================================================================
+       VANILLA JAVASCRIPT — WRAPPED IN DOMContentLoaded WITH NULL-SAFE CHECKS
+  ========================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // -----------------------------------------------------------------------
+      // CENTRAL APPLICATION STATE
+      // -----------------------------------------------------------------------
+      const state = {
+        xp: 0,
+        awarded: new Set(),
+        activeTab: 'tab-1',
+        // Tab 1
+        checkedGoals: new Set(),
+        currentVocab: 'chemical reaction',
+        exploredVocab: new Set(['chemical reaction']),
+        vocabDefVisible: true,
+        chocoState: 'solid', // 'solid', 'melted', 'nuts_mixed', 'nuts_separated'
+        chocoQDone: new Set(),
+        activeRx: 'concrete',
+        rxProgress: 0,
+        rxAnimating: false,
+        sortedItems: new Set(),
+        // Tab 2
+        equipChecked: new Set(),
+        jarSetup: { wool: false, labels: false, water1: false, water2lid: false },
+        jarPred: null,
+        rustDay: 0,
+        p65Completed: new Set(),
+        // Tab 3
+        activeStruct: 'car',
+        activeShield: 'none',
+        testedShields: new Set(),
+        selectedEnvBenefits: new Set([0, 1]),
+        // Tab 4
+        quizAnswered: {},
+        trafficLight: 'Pending'
+      };
+
+      const TOTAL_MILESTONES = 38;
+
+      function showToast(msg) {
+        const banner = document.getElementById('toast-banner');
+        if (!banner) return;
+        banner.textContent = msg;
+        banner.classList.add('show');
+        clearTimeout(banner._timer);
+        banner._timer = setTimeout(() => banner.classList.remove('show'), 2500);
+      }
+
+      function awardXP(key, pts, label) {
+        if (state.awarded.has(key)) return;
+        state.awarded.add(key);
+        state.xp += pts;
+
+        const xpEl = document.getElementById('xp-display');
+        const certXpEl = document.getElementById('cert-out-xp');
+        const pctEl = document.getElementById('progress-pct');
+        const fillEl = document.getElementById('progress-fill');
+
+        if (xpEl) xpEl.textContent = state.xp + ' XP';
+        if (certXpEl) certXpEl.textContent = state.xp + ' XP';
+
+        const pct = Math.min(100, Math.round((state.awarded.size / TOTAL_MILESTONES) * 100));
+        if (pctEl) pctEl.textContent = pct + '%';
+        if (fillEl) fillEl.style.width = pct + '%';
+
+        showToast(`+${pts} XP — ${label}`);
+      }
+
+      // -----------------------------------------------------------------------
+      // TAB NAVIGATION
+      // -----------------------------------------------------------------------
+      const tabButtons = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+
+      function switchTab(tabId) {
+        state.activeTab = tabId;
+        tabButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.tab === tabId));
+        tabPanels.forEach(panel => panel.classList.toggle('active', panel.id === tabId));
+        resizeAllCanvases();
+      }
+
+      tabButtons.forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      // -----------------------------------------------------------------------
+      // TAB 1A: 6-GOAL CHECKLIST & 3 VOCABULARY FLASHCARDS (PAGE 63)
+      // -----------------------------------------------------------------------
+      const goals6 = [
+        'Find out that new substances form in chemical reactions',
+        'Make a prediction for an investigation',
+        'Making drawings of observations',
+        'Make a conclusion for an investigation',
+        'Find out that we can obtain results by observing over time',
+        'Research information to answer a scientific question.'
+      ];
+
+      function renderGoalsList() {
+        const list = document.getElementById('goals-list');
+        if (!list) return;
+        list.innerHTML = '';
+
+        goals6.forEach((text, idx) => {
+          const row = document.createElement('label');
+          row.className = 'goal-item' + (state.checkedGoals.has(idx) ? ' checked' : '');
+          const cb = document.createElement('input');
+          cb.type = 'checkbox';
+          cb.checked = state.checkedGoals.has(idx);
+          cb.style.marginTop = '3px';
+
+          const span = document.createElement('span');
+          span.textContent = text;
+
+          cb.addEventListener('change', () => {
+            if (cb.checked) {
+              state.checkedGoals.add(idx);
+              row.classList.add('checked');
+              awardXP('goal34_' + idx, 10, 'Checked learning objective');
+            } else {
+              state.checkedGoals.delete(idx);
+              row.classList.remove('checked');
+            }
+            const c = document.getElementById('goals-counter');
+            if (c) c.textContent = `${state.checkedGoals.size} / 6 Checked`;
+          });
+
+          row.appendChild(cb);
+          row.appendChild(span);
+          list.appendChild(row);
+        });
+      }
+
+      const vocab3 = [
+        {
+          word: 'chemical reaction',
+          def: 'When substances are mixed together or heated and they change to form one or more NEW substances or materials.',
+          ex: 'Burning wood to make ash and gases, or iron rusting into reddish-brown rust, are chemical reactions.'
+        },
+        {
+          word: 'react',
+          def: 'When two or more substances interact and change chemically to produce a new substance.',
+          ex: 'Iron metal reacts with water and air to form rust.'
+        },
+        {
+          word: 'rust',
+          def: 'A weak, reddish-brown new substance formed when iron or steel reacts with water and air over time.',
+          ex: 'Old tin cans and cars left outside in damp air turn reddish-brown with rust.'
+        }
+      ];
+
+      function renderVocabCards() {
+        const btnWrap = document.getElementById('vocab-buttons');
+        if (!btnWrap) return;
+        btnWrap.innerHTML = '';
+
+        vocab3.forEach(item => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = item.word === state.currentVocab ? 'btn btn-rust' : 'btn btn-outline';
+          btn.style.padding = '7px 12px';
+          btn.style.fontSize = '12.5px';
+          btn.textContent = item.word;
+
+          btn.addEventListener('click', () => {
+            state.currentVocab = item.word;
+            state.exploredVocab.add(item.word);
+            const c = document.getElementById('vocab-counter');
+            if (c) c.textContent = `${state.exploredVocab.size} / 3 Explored`;
+
+            document.querySelectorAll('#vocab-buttons button').forEach(b => {
+              b.className = b.textContent === item.word ? 'btn btn-rust' : 'btn btn-outline';
+            });
+            updateVocabPanel(item);
+            speakText(item.word);
+            awardXP('vocab34_' + item.word, 10, `Explored keyword: ${item.word}`);
+          });
+
+          btnWrap.appendChild(btn);
+        });
+
+        updateVocabPanel(vocab3[0]);
+      }
+
+      function updateVocabPanel(item) {
+        const t = document.getElementById('vocab-title');
+        const d = document.getElementById('vocab-def');
+        const e = document.getElementById('vocab-ex');
+        if (t) t.textContent = item.word;
+        if (d) d.textContent = item.def;
+        if (e) e.innerHTML = `<strong>Textbook Example:</strong> ${item.ex}`;
+      }
+
+      function speakText(text) {
+        try {
+          if ('speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+            const utter = new SpeechSynthesisUtterance(text);
+            utter.rate = 0.9;
+            window.speechSynthesis.speak(utter);
+          } else {
+            showToast(`Keyword: "${text}"`);
+          }
+        } catch (err) {
+          showToast(`Keyword: "${text}"`);
+        }
+      }
+
+      const btnSpeakVocab = document.getElementById('btn-speak-vocab');
+      if (btnSpeakVocab) {
+        btnSpeakVocab.addEventListener('click', () => speakText(state.currentVocab));
+      }
+
+      const btnRevealVocab = document.getElementById('btn-reveal-vocab');
+      if (btnRevealVocab) {
+        btnRevealVocab.addEventListener('click', () => {
+          state.vocabDefVisible = !state.vocabDefVisible;
+          const panel = document.getElementById('vocab-def-panel');
+          if (panel) panel.style.display = state.vocabDefVisible ? 'block' : 'none';
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // TAB 1B: GETTING STARTED — CHOCOLATE & NUTS SIMULATOR (PAGE 63)
+      // -----------------------------------------------------------------------
+      const chocoCanvas = document.getElementById('chocolate-canvas');
+      const chCtx = chocoCanvas ? chocoCanvas.getContext('2d') : null;
+
+      function setChocolateState(newState, msg, xpKey, xpLabel) {
+        state.chocoState = newState;
+        const banner = document.getElementById('choco-status-banner');
+        if (banner) banner.textContent = msg;
+        if (xpKey) awardXP(xpKey, 10, xpLabel);
+      }
+
+      const btnChocoHeat = document.getElementById('btn-choco-heat');
+      if (btnChocoHeat) {
+        btnChocoHeat.addEventListener('click', () => {
+          setChocolateState(
+            'melted',
+            'Heated: The solid chocolate melted into liquid chocolate! It is STILL chocolate (a physical process, NOT a chemical reaction).',
+            'choco_heat',
+            'Melted chocolate (Physical change)'
+          );
+        });
+      }
+
+      const btnChocoCool = document.getElementById('btn-choco-cool');
+      if (btnChocoCool) {
+        btnChocoCool.addEventListener('click', () => {
+          setChocolateState(
+            'solid',
+            'Cooled: The melted liquid chocolate solidified back into a solid chocolate bar! Reversible physical change.',
+            'choco_cool',
+            'Cooled chocolate back to solid'
+          );
+        });
+      }
+
+      const btnChocoNuts = document.getElementById('btn-choco-nuts');
+      if (btnChocoNuts) {
+        btnChocoNuts.addEventListener('click', () => {
+          setChocolateState(
+            'nuts_mixed',
+            'Mixed Nuts In: This is a MIXTURE of chocolate and nuts. Neither substance changed into a new substance!',
+            'choco_nuts',
+            'Created chocolate & nuts mixture'
+          );
+        });
+      }
+
+      const btnChocoSeparate = document.getElementById('btn-choco-separate');
+      if (btnChocoSeparate) {
+        btnChocoSeparate.addEventListener('click', () => {
+          setChocolateState(
+            'nuts_separated',
+            'Separated: We picked/strained the nuts back out of the melted chocolate! Both the nuts and chocolate stayed the same.',
+            'choco_sep',
+            'Separated nuts from chocolate'
+          );
+        });
+      }
+
+      function renderChocolateCanvas() {
+        if (chCtx && chocoCanvas.width > 0 && chocoCanvas.height > 0) {
+          const w = chocoCanvas.width;
+          const h = chocoCanvas.height;
+          chCtx.clearRect(0, 0, w, h);
+
+          // Warm countertop background
+          chCtx.fillStyle = '#fffbeb';
+          chCtx.fillRect(0, 0, w, h);
+
+          const cx = w * 0.42;
+          const cy = h * 0.56;
+
+          // Plate / Pan
+          chCtx.fillStyle = '#e2e8f0';
+          chCtx.beginPath();
+          chCtx.ellipse(cx, cy + 36, 118, 24, 0, 0, Math.PI * 2);
+          chCtx.fill();
+          chCtx.strokeStyle = '#94a3b8';
+          chCtx.lineWidth = 2;
+          chCtx.stroke();
+
+          if (state.chocoState === 'solid') {
+            // Solid chocolate bar squares
+            chCtx.fillStyle = '#5c2d16';
+            chCtx.strokeStyle = '#3b1a0b';
+            chCtx.lineWidth = 2;
+            chCtx.fillRect(cx - 72, cy - 16, 144, 52);
+            chCtx.strokeRect(cx - 72, cy - 16, 144, 52);
+            // Grid lines
+            chCtx.beginPath();
+            chCtx.moveTo(cx - 24, cy - 16); chCtx.lineTo(cx - 24, cy + 36);
+            chCtx.moveTo(cx + 24, cy - 16); chCtx.lineTo(cx + 24, cy + 36);
+            chCtx.moveTo(cx - 72, cy + 10); chCtx.lineTo(cx + 72, cy + 10);
+            chCtx.stroke();
+          } else {
+            // Melted liquid chocolate pool
+            chCtx.fillStyle = '#6b3419';
+            chCtx.beginPath();
+            chCtx.ellipse(cx, cy + 28, 96, 18, 0, 0, Math.PI * 2);
+            chCtx.fill();
+
+            if (state.chocoState === 'melted') {
+              // Heat waves
+              chCtx.strokeStyle = '#f59e0b';
+              chCtx.lineWidth = 2.5;
+              for (let i = -1; i <= 1; i++) {
+                chCtx.beginPath();
+                chCtx.moveTo(cx + i * 36, cy - 6);
+                chCtx.quadraticCurveTo(cx + i * 36 + 8, cy - 22, cx + i * 36, cy - 38);
+                chCtx.stroke();
+              }
+            }
+
+            if (state.chocoState === 'nuts_mixed') {
+              // Hazelnuts inside chocolate
+              const nutPos = [[-45, 24], [-15, 31], [18, 22], [48, 29], [0, 19]];
+              nutPos.forEach(([nx, ny]) => {
+                chCtx.fillStyle = '#d97706';
+                chCtx.beginPath();
+                chCtx.ellipse(cx + nx, cy + ny, 9, 6, 0.2, 0, Math.PI * 2);
+                chCtx.fill();
+              });
+            }
+          }
+
+          // Side bowl of nuts (full when solid, melted, or separated)
+          const bx = w * 0.82;
+          const by = cy + 22;
+          chCtx.fillStyle = '#cbd5e1';
+          chCtx.beginPath();
+          chCtx.arc(bx, by, 32, 0, Math.PI, false);
+          chCtx.fill();
+          chCtx.strokeStyle = '#64748b';
+          chCtx.stroke();
+
+          if (state.chocoState !== 'nuts_mixed') {
+            [[-12, -4], [0, -8], [12, -4], [-6, -12], [7, -11]].forEach(([nx, ny]) => {
+              chCtx.fillStyle = '#d97706';
+              chCtx.beginPath();
+              chCtx.ellipse(bx + nx, by + ny, 7, 5, 0, 0, Math.PI * 2);
+              chCtx.fill();
+            });
+          }
+
+          chCtx.fillStyle = '#0f172a';
+          chCtx.font = 'bold 12px system-ui, sans-serif';
+          chCtx.textAlign = 'center';
+          chCtx.fillText('Page 63 Warm-Up: Chocolate & Nuts (Physical Process — No New Substance)', w / 2, 24);
+        }
+        requestAnimationFrame(renderChocolateCanvas);
+      }
+
+      // Getting Started Questions 1, 2, 3, 4a, 4b (Page 63)
+      const chocoQuestions5 = [
+        {
+          id: 'cq1',
+          q: '1. What happens to chocolate when you heat it?',
+          options: ['It melts and changes state from a solid to a liquid.', 'It turns into grey ash and smoke.'],
+          correct: 0,
+          explain: 'Heating causes the solid chocolate to melt into a liquid.'
+        },
+        {
+          id: 'cq2',
+          q: '2. Does the chocolate change in any other way? Give a reason for your answer.',
+          options: ['No — it is still chocolate (same taste, smell, and substance), just in liquid form.', 'Yes — it becomes a brand-new metal substance.'],
+          correct: 0,
+          explain: 'No! Melting is a physical process—the chocolate only changes its state/shape, not what substance it is.'
+        },
+        {
+          id: 'cq3',
+          q: '3. Can you change the chocolate back to the way it was before you heated it? Say how.',
+          options: ['Yes — by cooling it (putting it in a cool place or fridge) so it solidifies again.', 'No — melted chocolate can never become solid again.'],
+          correct: 0,
+          explain: 'Yes! Cooling removes heat energy so the liquid chocolate solidifies back into solid chocolate.'
+        },
+        {
+          id: 'cq4a',
+          q: '4a. If you mix nuts with the heated chocolate, does the chocolate change into a new substance? Say why or why not.',
+          options: ['No — mixing nuts and chocolate only makes a mixture; neither substance reacts to form a new substance.', 'Yes — the nuts and chocolate chemically react to form concrete.'],
+          correct: 0,
+          explain: 'No! Both the chocolate and the nuts remain the exact same substances—they are simply mixed together.'
+        },
+        {
+          id: 'cq4b',
+          q: '4b. Can you take the nuts out of the chocolate? How?',
+          options: ['Yes — by picking the nuts out by hand or straining them while the chocolate is melted.', 'No — it is impossible to separate nuts from melted chocolate.'],
+          correct: 0,
+          explain: 'Yes! Because it is only a physical mixture, you can pick the nuts out or use a strainer/sieve while the chocolate is liquid.'
+        }
+      ];
+
+      function renderChocoQuestions() {
+        const list = document.getElementById('choco-questions-list');
+        if (!list) return;
+        list.innerHTML = '';
+
+        chocoQuestions5.forEach(item => {
+          const box = document.createElement('div');
+          box.className = 'sub-box';
+          box.style.padding = '11px 13px';
+
+          const qEl = document.createElement('div');
+          qEl.style.fontSize = '13px';
+          qEl.style.fontWeight = '800';
+          qEl.style.marginBottom = '6px';
+          qEl.textContent = item.q;
+          box.appendChild(qEl);
+
+          const fb = document.createElement('div');
+          fb.style.display = 'none';
+          fb.style.marginTop = '6px';
+          fb.style.fontSize = '12px';
+          fb.style.fontWeight = '700';
+          fb.style.padding = '6px 9px';
+          fb.style.borderRadius = '8px';
+
+          item.options.forEach((opt, idx) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn btn-outline';
+            btn.style.width = '100%';
+            btn.style.justifyContent = 'flex-start';
+            btn.style.textAlign = 'left';
+            btn.style.padding = '6px 10px';
+            btn.style.fontSize = '12px';
+            btn.style.marginBottom = '4px';
+            btn.textContent = opt;
+
+            btn.addEventListener('click', () => {
+              const ok = idx === item.correct;
+              fb.style.display = 'block';
+              fb.style.background = ok ? 'var(--emerald-50)' : 'var(--rose-50)';
+              fb.style.color = ok ? 'var(--emerald-800)' : 'var(--rose-700)';
+              fb.textContent = (ok ? 'Correct! ' : 'Try again — ') + item.explain;
+
+              if (ok) {
+                state.chocoQDone.add(item.id);
+                const c = document.getElementById('choco-q-counter');
+                if (c) c.textContent = `${state.chocoQDone.size} / 5 Questions Answered`;
+                awardXP(item.id, 10, `Answered Getting Started ${item.q.split('.')[0]}`);
+              }
+            });
+            box.appendChild(btn);
+          });
+
+          box.appendChild(fb);
+          list.appendChild(box);
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // TAB 1C: MAKING NEW SUBSTANCES — REACTION BENCH & SORTING (PAGE 64)
+      // -----------------------------------------------------------------------
+      const rxCanvas = document.getElementById('reaction-bench-canvas');
+      const rxCtx = rxCanvas ? rxCanvas.getContext('2d') : null;
+
+      const reactionsData = {
+        concrete: {
+          title: 'Reaction A: Mixing Concrete',
+          eq: '<span>cement powder + sand + water + limestone</span><span>—[ react ]→</span><span>hard solid concrete (NEW SUBSTANCE)</span>',
+          desc: 'When builders mix cement powder with sand, water, and limestone, the substances react together to form a brand-new hard material called <strong>concrete</strong>. It is not possible to turn concrete back into the substances that made it!'
+        },
+        wood: {
+          title: 'Reaction B: Burning Wood',
+          eq: '<span>wood + heat + air</span><span>—[ react ]→</span><span>grey ash + two different gases (NEW SUBSTANCES)</span>',
+          desc: 'Burning wood is a chemical reaction. When we heat the wood, it reacts with the air. A grey substance called <strong>ash</strong> and <strong>two different gases</strong> form. The ash and gases are brand-new substances!'
+        },
+        rust: {
+          title: 'Reaction C: Rusting Metal (Tin Cans & Cars)',
+          eq: '<span>iron metal + water + air</span><span>—[ react ]→</span><span>reddish-brown rust (NEW SUBSTANCE)</span>',
+          desc: 'Old tin cans and cars turn a reddish-brown colour when left outside for a long time. The metal reacts with water and air to form a weak new substance called <strong>rust</strong>.'
+        }
+      };
+
+      function selectReaction(rxKey) {
+        state.activeRx = rxKey;
+        state.rxProgress = 0;
+        state.rxAnimating = false;
+
+        document.querySelectorAll('[data-rx]').forEach(btn => {
+          btn.className = btn.dataset.rx === rxKey ? 'btn btn-amber' : 'btn btn-outline';
+        });
+
+        const data = reactionsData[rxKey];
+        const t = document.getElementById('rx-title');
+        const eq = document.getElementById('rx-equation');
+        const d = document.getElementById('rx-description');
+        if (t) t.textContent = data.title;
+        if (eq) eq.innerHTML = data.eq;
+        if (d) d.innerHTML = data.desc;
+      }
+
+      document.querySelectorAll('[data-rx]').forEach(btn => {
+        btn.addEventListener('click', () => selectReaction(btn.dataset.rx));
+      });
+
+      const btnTriggerRx = document.getElementById('btn-trigger-rx');
+      if (btnTriggerRx) {
+        btnTriggerRx.addEventListener('click', () => {
+          state.rxAnimating = true;
+          state.rxProgress = 0;
+          awardXP('rx_' + state.activeRx, 15, `Ran ${reactionsData[state.activeRx].title}`);
+        });
+      }
+
+      function renderReactionBenchCanvas() {
+        if (rxCtx && rxCanvas.width > 0 && rxCanvas.height > 0) {
+          const w = rxCanvas.width;
+          const h = rxCanvas.height;
+          rxCtx.clearRect(0, 0, w, h);
+
+          if (state.rxAnimating && state.rxProgress < 1) {
+            state.rxProgress = Math.min(1, state.rxProgress + 0.015);
+          }
+          const p = state.rxProgress;
+          const cx = w / 2;
+          const cy = h / 2 + 12;
+
+          rxCtx.fillStyle = '#f8fafc';
+          rxCtx.font = 'bold 12px system-ui, sans-serif';
+          rxCtx.textAlign = 'center';
+
+          if (state.activeRx === 'concrete') {
+            rxCtx.fillText(p < 0.5 ? 'BEFORE: Cement Powder + Sand + Water + Limestone' : 'AFTER: Hard Solid Concrete Block (New Irreversible Substance)', cx, 24);
+            // Bucket
+            rxCtx.fillStyle = '#64748b';
+            rxCtx.beginPath();
+            rxCtx.moveTo(cx - 75, cy - 30);
+            rxCtx.lineTo(cx + 75, cy - 30);
+            rxCtx.lineTo(cx + 58, cy + 68);
+            rxCtx.lineTo(cx - 58, cy + 68);
+            rxCtx.closePath();
+            rxCtx.fill();
+
+            // Contents transition from loose powders/water to solid concrete
+            rxCtx.fillStyle = p < 0.5 ? '#cbd5e1' : '#78716c';
+            rxCtx.fillRect(cx - 56, cy - 10, 112, 74);
+
+            if (p < 0.5) {
+              rxCtx.fillStyle = '#38bdf8';
+              rxCtx.fillRect(cx - 56, cy - 10, 112, 16);
+              rxCtx.fillStyle = '#facc15';
+              rxCtx.fillRect(cx - 56, cy + 6, 56, 20);
+            } else {
+              rxCtx.fillStyle = '#f8fafc';
+              rxCtx.fillText('HARD CONCRETE', cx, cy + 32);
+            }
+          } else if (state.activeRx === 'wood') {
+            rxCtx.fillText(p < 0.5 ? 'BEFORE: Solid Wood Logs + Air' : 'AFTER: Grey Ash + Two New Gases Rising', cx, 24);
+            // Wood logs -> grey ash pile
+            if (p < 0.85) {
+              rxCtx.fillStyle = p < 0.4 ? '#78350f' : '#292524';
+              rxCtx.fillRect(cx - 70, cy + 26, 140, 26);
+              rxCtx.fillRect(cx - 50, cy + 6, 100, 22);
+            }
+            if (p > 0.2) {
+              // Grey ash mound
+              rxCtx.fillStyle = '#9ca3af';
+              rxCtx.beginPath();
+              rxCtx.ellipse(cx, cy + 52, 40 + p * 45, 8 + p * 12, 0, Math.PI, 0, false);
+              rxCtx.fill();
+
+              // Flames & rising gas bubbles
+              if (p < 0.9) {
+                rxCtx.fillStyle = '#f97316';
+                rxCtx.beginPath();
+                rxCtx.arc(cx - 14, cy + 6, 16, 0, Math.PI * 2);
+                rxCtx.arc(cx + 14, cy + 4, 14, 0, Math.PI * 2);
+                rxCtx.fill();
+              }
+              rxCtx.fillStyle = 'rgba(203, 213, 225, 0.75)';
+              const gy = cy - 25 - ((performance.now() * 0.05) % 45);
+              rxCtx.beginPath();
+              rxCtx.arc(cx - 22, gy, 10, 0, Math.PI * 2);
+              rxCtx.arc(cx + 20, gy - 12, 12, 0, Math.PI * 2);
+              rxCtx.fill();
+            }
+          } else {
+            rxCtx.fillText(p < 0.5 ? 'BEFORE: Shiny Metal Tin Can' : 'AFTER: Reddish-Brown Rust Coating (New Substance)', cx, 24);
+            // Tin Can cylinder
+            rxCtx.fillStyle = '#94a3b8';
+            rxCtx.fillRect(cx - 48, cy - 36, 96, 96);
+            rxCtx.strokeStyle = '#cbd5e1';
+            rxCtx.lineWidth = 2;
+            rxCtx.strokeRect(cx - 48, cy - 36, 96, 96);
+
+            // Reddish-brown rust patches growing with p
+            if (p > 0.05) {
+              rxCtx.fillStyle = `rgba(180, 62, 22, ${0.3 + p * 0.65})`;
+              rxCtx.beginPath();
+              rxCtx.ellipse(cx - 12, cy + 4, 24 * p + 6, 30 * p + 6, 0.3, 0, Math.PI * 2);
+              rxCtx.ellipse(cx + 20, cy + 26, 20 * p + 4, 22 * p + 4, -0.2, 0, Math.PI * 2);
+              rxCtx.fill();
+            }
+          }
+        }
+        requestAnimationFrame(renderReactionBenchCanvas);
+      }
+
+      // 6-Item Sorting Challenge: Physical Process vs. Chemical Reaction
+      const sorting6 = [
+        { id: 's1', title: 'Melting chocolate in a warm pan', type: 'physical', reason: 'Physical process: it is still chocolate, just melted into a liquid.' },
+        { id: 's2', title: 'Burning wood in a campfire', type: 'chemical', reason: 'Chemical reaction: wood reacts with air to form new substances (ash and gases).' },
+        { id: 's3', title: 'Old tin cans turning reddish-brown outside', type: 'chemical', reason: 'Chemical reaction: iron reacts with water and air to form rust.' },
+        { id: 's4', title: 'Mixing nuts into melted chocolate', type: 'physical', reason: 'Physical process: no new substance forms and the nuts can be picked out.' },
+        { id: 's5', title: 'Mixing cement, sand, water & limestone into concrete', type: 'chemical', reason: 'Chemical reaction: forms a brand-new hard material (concrete) that cannot be turned back.' },
+        { id: 's6', title: 'Freezing liquid water into ice cubes', type: 'physical', reason: 'Physical process: water only changes state from liquid to solid.' }
+      ];
+
+      function renderSortingChallenge() {
+        const grid = document.getElementById('sorting-cards-grid');
+        if (!grid) return;
+        grid.innerHTML = '';
+
+        sorting6.forEach(item => {
+          const card = document.createElement('div');
+          card.className = 'sub-box';
+          card.style.background = '#fff';
+
+          const title = document.createElement('div');
+          title.style.fontSize = '13px';
+          title.style.fontWeight = '800';
+          title.style.marginBottom = '8px';
+          title.textContent = item.title;
+          card.appendChild(title);
+
+          const btnRow = document.createElement('div');
+          btnRow.style.display = 'flex';
+          btnRow.style.gap = '6px';
+
+          const fb = document.createElement('div');
+          fb.style.display = 'none';
+          fb.style.marginTop = '7px';
+          fb.style.fontSize = '11.5px';
+          fb.style.fontWeight = '700';
+          fb.style.padding = '6px 8px';
+          fb.style.borderRadius = '7px';
+
+          ['physical', 'chemical'].forEach(choice => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn btn-outline';
+            btn.style.flex = '1';
+            btn.style.padding = '6px 8px';
+            btn.style.fontSize = '11.5px';
+            btn.textContent = choice === 'physical' ? 'Physical Process' : 'Chemical Reaction';
+
+            btn.addEventListener('click', () => {
+              const ok = choice === item.type;
+              fb.style.display = 'block';
+              fb.style.background = ok ? 'var(--emerald-50)' : 'var(--rose-50)';
+              fb.style.color = ok ? 'var(--emerald-800)' : 'var(--rose-700)';
+              fb.textContent = (ok ? 'Spot on! ' : 'Not quite — ') + item.reason;
+
+              if (ok) {
+                state.sortedItems.add(item.id);
+                const c = document.getElementById('sort-counter');
+                if (c) c.textContent = `${state.sortedItems.size} / 6 Classified`;
+                awardXP('sort_' + item.id, 10, `Classified: ${item.title}`);
+              }
+            });
+
+            btnRow.appendChild(btn);
+          });
+
+          card.appendChild(btnRow);
+          card.appendChild(fb);
+          grid.appendChild(card);
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // TAB 2: THINK LIKE A SCIENTIST — 3-JAR RUST INVESTIGATION (PAGE 65)
+      // -----------------------------------------------------------------------
+      const rustCanvas = document.getElementById('rust-jars-canvas');
+      const rCtx = rustCanvas ? rustCanvas.getContext('2d') : null;
+      const rustDaySlider = document.getElementById('rust-day-slider');
+
+      const rustEquip4 = [
+        'Three pieces of wire wool',
+        'Three glass jars and one lid',
+        'Water',
+        'A marking pen'
+      ];
+
+      function renderRustEquip() {
+        const wrap = document.getElementById('rust-equip-list');
+        if (!wrap) return;
+        wrap.innerHTML = '';
+
+        rustEquip4.forEach((eq, idx) => {
+          const label = document.createElement('label');
+          label.className = 'goal-item' + (state.equipChecked.has(idx) ? ' checked' : '');
+          label.style.flex = '1 1 200px';
+          const cb = document.createElement('input');
+          cb.type = 'checkbox';
+          cb.checked = state.equipChecked.has(idx);
+
+          const sp = document.createElement('span');
+          sp.textContent = eq;
+
+          cb.addEventListener('change', () => {
+            if (cb.checked) {
+              state.equipChecked.add(idx);
+              label.classList.add('checked');
+              awardXP('req_' + idx, 5, `Checked equipment: ${eq}`);
+            } else {
+              state.equipChecked.delete(idx);
+              label.classList.remove('checked');
+            }
+            const c = document.getElementById('equip-counter');
+            if (c) c.textContent = `${state.equipChecked.size} / 4 Checked`;
+          });
+
+          label.appendChild(cb);
+          label.appendChild(sp);
+          wrap.appendChild(label);
+        });
+      }
+
+      function checkJarSetupComplete() {
+        const s = state.jarSetup;
+        const done = s.wool && s.labels && s.water1 && s.water2lid;
+        const st = document.getElementById('setup-status-text');
+        if (done) {
+          if (rustDaySlider) rustDaySlider.disabled = false;
+          if (st) {
+            st.style.color = 'var(--emerald-800)';
+            st.textContent = 'All 3 Jars Ready! Lock your prediction below, then drag the Time-Lapse Slider from Day 0 to Day 2 and Day 4.';
+          }
+          awardXP('jar_setup_all', 15, 'Built 3-Jar Rust Investigation setup');
+        }
+      }
+
+      const btnSetupWool = document.getElementById('btn-setup-wool');
+      if (btnSetupWool) {
+        btnSetupWool.addEventListener('click', () => {
+          state.jarSetup.wool = true;
+          btnSetupWool.classList.add('selected');
+          checkJarSetupComplete();
+        });
+      }
+
+      const btnSetupLabels = document.getElementById('btn-setup-labels');
+      if (btnSetupLabels) {
+        btnSetupLabels.addEventListener('click', () => {
+          state.jarSetup.labels = true;
+          btnSetupLabels.classList.add('selected');
+          checkJarSetupComplete();
+        });
+      }
+
+      const btnSetupWater1 = document.getElementById('btn-setup-water1');
+      if (btnSetupWater1) {
+        btnSetupWater1.addEventListener('click', () => {
+          state.jarSetup.water1 = true;
+          btnSetupWater1.classList.add('selected');
+          checkJarSetupComplete();
+        });
+      }
+
+      const btnSetupWater2Lid = document.getElementById('btn-setup-water2lid');
+      if (btnSetupWater2Lid) {
+        btnSetupWater2Lid.addEventListener('click', () => {
+          state.jarSetup.water2lid = true;
+          btnSetupWater2Lid.classList.add('selected');
+          checkJarSetupComplete();
+        });
+      }
+
+      document.querySelectorAll('[data-jarpred]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.jarPred = btn.dataset.jarpred;
+          document.querySelectorAll('[data-jarpred]').forEach(b => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          const fb = document.getElementById('jar-pred-feedback');
+          if (fb) {
+            fb.textContent = 'Prediction Locked! Now drag the Time-Lapse Slider to Day 2 and Day 4 to test your prediction.';
+          }
+          awardXP('jar_pred_lock', 10, 'Locked scientific prediction for 3-Jar Rust Test');
+        });
+      });
+
+      function updateRustDay(day) {
+        state.rustDay = day;
+        const badge = document.getElementById('jar-day-badge');
+        const label = document.getElementById('rust-day-label');
+        const notes = document.getElementById('jar-obs-notes');
+
+        if (badge) badge.textContent = `Timeline: Day ${day}`;
+        if (label) label.textContent = `Day ${day}`;
+
+        if (notes) {
+          if (day === 0) {
+            notes.innerHTML = '• <strong>Jar 1 (Water + Air):</strong> Clean grey wire wool partially covered in water.<br>• <strong>Jar 2 (Water only, Sealed Lid):</strong> Clean grey wire wool completely covered in water.<br>• <strong>Jar 3 (Dry Air only, Open):</strong> Clean dry grey wire wool.';
+          } else if (day <= 2) {
+            notes.innerHTML = '• <strong>Jar 1 (Water + Air):</strong> Heavy <strong>reddish-brown rust</strong> formed where wire wool meets water and air!<br>• <strong>Jar 2 (Water only, Sealed Lid):</strong> Wire wool stays mostly grey (no air inside).<br>• <strong>Jar 3 (Dry Air only, Open):</strong> Wire wool stays dry and grey (no water).';
+            if (day === 2) awardXP('rust_day2', 15, 'Observed 3 jars after 2 days');
+          } else {
+            notes.innerHTML = '• <strong>Jar 1 (Day 4):</strong> Even MORE thick reddish-brown rust formed and the water turned rusty orange!<br>• <strong>Jar 2 (Day 4):</strong> Still sealed from air — virtually no rust.<br>• <strong>Jar 3 (Day 4):</strong> Still dry — no rust.';
+            if (day === 4) awardXP('rust_day4', 15, 'Observed 3 jars after 4 days (Question 2b)');
+          }
+        }
+      }
+
+      if (rustDaySlider) {
+        rustDaySlider.addEventListener('input', (e) => {
+          updateRustDay(parseInt(e.target.value, 10));
+        });
+      }
+
+      function renderRustJarsCanvas() {
+        if (rCtx && rustCanvas.width > 0 && rustCanvas.height > 0) {
+          const w = rustCanvas.width;
+          const h = rustCanvas.height;
+          rCtx.clearRect(0, 0, w, h);
+
+          // Lab bench shelf
+          rCtx.fillStyle = '#f1f5f9';
+          rCtx.fillRect(0, 0, w, h);
+          rCtx.fillStyle = '#cbd5e1';
+          rCtx.fillRect(0, h - 42, w, 42);
+
+          const jarXs = [w * 0.2, w * 0.5, w * 0.8];
+          const jarTitles = ['Jar 1: Water + Air', 'Jar 2: Water + Lid', 'Jar 3: Dry Air Only'];
+          const jarYTop = 62;
+          const jarH = h - 108;
+          const jarW = Math.min(96, w * 0.22);
+
+          jarXs.forEach((jx, i) => {
+            const left = jx - jarW / 2;
+
+            // Water fill inside Jar 1 (partial) and Jar 2 (full)
+            if (i === 0 && state.jarSetup.water1) {
+              const rustTint = state.rustDay > 0 ? Math.min(0.45, state.rustDay * 0.11) : 0;
+              rCtx.fillStyle = rustTint > 0 ? `rgba(194, 65, 12, ${0.25 + rustTint})` : 'rgba(56, 189, 248, 0.45)';
+              rCtx.fillRect(left + 3, jarYTop + jarH * 0.66, jarW - 6, jarH * 0.34 - 3);
+            } else if (i === 1 && state.jarSetup.water2lid) {
+              rCtx.fillStyle = 'rgba(56, 189, 248, 0.52)';
+              rCtx.fillRect(left + 3, jarYTop + jarH * 0.32, jarW - 6, jarH * 0.68 - 3);
+            }
+
+            // Wire wool ball inside each jar
+            if (state.jarSetup.wool) {
+              const wy = jarYTop + jarH - 28;
+              // Base grey steel wool
+              rCtx.fillStyle = '#475569';
+              rCtx.beginPath();
+              rCtx.arc(jx, wy, 22, 0, Math.PI * 2);
+              rCtx.fill();
+
+              // Reddish-brown rust on Jar 1 as days increase
+              if (i === 0 && state.rustDay > 0) {
+                const rustAlpha = Math.min(0.95, 0.35 + state.rustDay * 0.16);
+                rCtx.fillStyle = `rgba(194, 65, 12, ${rustAlpha})`;
+                rCtx.beginPath();
+                rCtx.arc(jx, wy - 2, 21, 0, Math.PI * 2);
+                rCtx.fill();
+              }
+            }
+
+            // Glass Jar Outline
+            rCtx.strokeStyle = '#64748b';
+            rCtx.lineWidth = 2.5;
+            rCtx.strokeRect(left, jarYTop, jarW, jarH);
+
+            // Pink Lid on Jar 2 (Page 65 diagram)
+            if (i === 1 && state.jarSetup.water2lid) {
+              rCtx.fillStyle = '#f472b6';
+              rCtx.fillRect(left - 4, jarYTop - 16, jarW + 8, 16);
+              rCtx.strokeStyle = '#be185d';
+              rCtx.strokeRect(left - 4, jarYTop - 16, jarW + 8, 16);
+            }
+
+            // Jar Number Label (1, 2, 3)
+            if (state.jarSetup.labels) {
+              rCtx.fillStyle = '#0f172a';
+              rCtx.font = 'bold 16px system-ui, sans-serif';
+              rCtx.textAlign = 'center';
+              rCtx.fillText(String(i + 1), jx, jarYTop + 34);
+            }
+
+            // Caption below jar
+            rCtx.fillStyle = '#0f172a';
+            rCtx.font = 'bold 11.5px system-ui, sans-serif';
+            rCtx.textAlign = 'center';
+            rCtx.fillText(jarTitles[i], jx, h - 16);
+          });
+        }
+        requestAnimationFrame(renderRustJarsCanvas);
+      }
+
+      // All Page 65 Questions (1a, 1b, 2a, 2b, 3, 4)
+      const page65Questions = [
+        {
+          id: 'p65_1a',
+          q: '1a. In which jar or jars did the wire wool rust?',
+          scaffold: 'The wire wool rusted in Jar 1 (the jar with water and open to the air).',
+          model: 'The wire wool rusted in Jar 1 (which contained both water and air).'
+        },
+        {
+          id: 'p65_1b',
+          q: '1b. Was your prediction correct?',
+          scaffold: 'Yes, my prediction was correct because only Jar 1 had both water and air needed for rusting.',
+          model: 'Yes (if you predicted Jar 1), because Jar 1 was the only jar where the wire wool was exposed to both water and air.'
+        },
+        {
+          id: 'p65_2a',
+          q: '2a. Why did you need to wait two days to observe the jars?',
+          scaffold: 'Rusting is a slow chemical reaction, so it takes time (two days) to see enough rust form.',
+          model: 'Rusting is a slow chemical reaction that takes time to happen, so waiting two days allows enough reddish-brown rust to form to observe.'
+        },
+        {
+          id: 'p65_2b',
+          q: '2b. What do you think will change if you wait another two days and then observe the jars again?',
+          scaffold: 'More reddish-brown rust will form on the wire wool in Jar 1 and the water will look rustier.',
+          model: 'Even more reddish-brown rust will form on the wire wool in Jar 1 (and the water will become more orange-brown), while Jars 2 and 3 still will not rust.'
+        },
+        {
+          id: 'p65_3',
+          q: '3. Make a conclusion for this investigation. Say why you made this conclusion.',
+          scaffold: 'Iron needs both water and air to react and form rust, because only Jar 1 (with water and air) rusted.',
+          model: 'Iron/wire wool needs BOTH water and air to react and form rust. We know this because Jar 1 (water + air) rusted, while Jar 2 (water only, no air) and Jar 3 (air only, no water) did not rust.'
+        },
+        {
+          id: 'p65_4',
+          q: '4. Which type of scientific enquiry did you use in the investigation?',
+          scaffold: 'Observing over time (because we observed the jars after two days and four days).',
+          model: 'Observing over time (we observed changes in the three jars over two days).'
+        }
+      ];
+
+      function renderQuestionCards(items, containerId, counterId, stateSet, xpPrefix) {
+        const grid = document.getElementById(containerId);
+        if (!grid) return;
+        grid.innerHTML = '';
+
+        items.forEach(item => {
+          const box = document.createElement('div');
+          box.className = 'sub-box';
+
+          const qTitle = document.createElement('div');
+          qTitle.style.fontSize = '13.5px';
+          qTitle.style.fontWeight = '800';
+          qTitle.style.marginBottom = '8px';
+          qTitle.textContent = item.q;
+
+          const input = document.createElement('input');
+          input.type = 'text';
+          input.placeholder = 'Write your answer or click Quick Scaffold...';
+          input.style.marginBottom = '8px';
+
+          const row = document.createElement('div');
+          row.style.display = 'flex';
+          row.style.flexWrap = 'wrap';
+          row.style.gap = '8px';
+
+          const scafBtn = document.createElement('button');
+          scafBtn.type = 'button';
+          scafBtn.className = 'btn btn-outline';
+          scafBtn.style.padding = '5px 10px';
+          scafBtn.style.fontSize = '11.5px';
+          scafBtn.textContent = 'Quick Scaffold';
+
+          const checkBtn = document.createElement('button');
+          checkBtn.type = 'button';
+          checkBtn.className = 'btn btn-rust';
+          checkBtn.style.padding = '5px 10px';
+          checkBtn.style.fontSize = '11.5px';
+          checkBtn.textContent = 'Reveal Model Answer (+10 XP)';
+
+          const modelBox = document.createElement('div');
+          modelBox.style.display = 'none';
+          modelBox.style.marginTop = '8px';
+          modelBox.style.padding = '8px 10px';
+          modelBox.style.borderRadius = '8px';
+          modelBox.style.background = 'var(--emerald-50)';
+          modelBox.style.color = 'var(--emerald-800)';
+          modelBox.style.fontSize = '12.5px';
+          modelBox.style.fontWeight = '700';
+          modelBox.textContent = 'Model Answer: ' + item.model;
+
+          scafBtn.addEventListener('click', () => {
+            input.value = item.scaffold;
+          });
+
+          checkBtn.addEventListener('click', () => {
+            modelBox.style.display = 'block';
+            stateSet.add(item.id);
+            const c = document.getElementById(counterId);
+            if (c) c.textContent = `${stateSet.size} / ${items.length} Answered`;
+            awardXP(xpPrefix + '_' + item.id, 10, `Completed Question ${item.q.split('.')[0]}`);
+          });
+
+          row.appendChild(scafBtn);
+          row.appendChild(checkBtn);
+          box.appendChild(qTitle);
+          box.appendChild(input);
+          box.appendChild(row);
+          box.appendChild(modelBox);
+          grid.appendChild(box);
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // TAB 3: RUST PREVENTION ENGINEERING & OMAN ENVIRONMENT (PAGE 66)
+      // -----------------------------------------------------------------------
+      const shieldCanvas = document.getElementById('shield-canvas');
+      const sCtx = shieldCanvas ? shieldCanvas.getContext('2d') : null;
+
+      const shieldsData = [
+        {
+          id: 'paint',
+          name: '1. Painting',
+          color: '#0284c7',
+          title: 'Protective Paint Layer Applied!',
+          desc: 'A smooth waterproof coat of paint seals the iron surface on cars, coastal bridges, and metal gates in Barka so humid sea air and rain cannot reach the metal.',
+          science: 'Paint acts as a physical barrier that blocks BOTH water and air from touching the iron underneath.'
+        },
+        {
+          id: 'oil',
+          name: '2. Oil / Grease',
+          color: '#ca8a04',
+          title: 'Oil / Grease Coating Applied!',
+          desc: 'Coating moving metal parts (like gate hinges, bicycle chains, and car engine parts) with oil or grease repels water and stops moisture from sticking.',
+          science: 'Oil and water do not mix! The oily layer pushes water away and keeps air out.'
+        },
+        {
+          id: 'zinc',
+          name: '3. Galvanising (Zinc)',
+          color: '#14b8a6',
+          title: 'Galvanised Zinc Shield Applied!',
+          desc: 'Engineers dip steel bridge beams, street poles, and coastal railings in molten zinc (galvanising). Even in salty sea air along the Batinah coast, the zinc protects the steel for decades!',
+          science: 'A thin outer layer of zinc metal covers the iron and reacts first, keeping the structural iron strong.'
+        },
+        {
+          id: 'plastic',
+          name: '4. Plastic Coating',
+          color: '#8b5cf6',
+          title: 'Waterproof Plastic Coating Applied!',
+          desc: 'Metal fences, garden gates, and dish racks coated in thick plastic cannot get wet or touch air.',
+          science: 'Plastic is waterproof and does not rust, completely sealing the iron core inside.'
+        },
+        {
+          id: 'dry',
+          name: '5. Keeping Dry',
+          color: '#10b981',
+          title: 'Dry Shelter & Dehumidified Storage!',
+          desc: 'Parking cars under shaded dry garages and wiping metal tools dry removes water so the chemical reaction cannot start.',
+          science: 'Remember our Jar 3 experiment! Without water, air alone cannot make iron rust.'
+        }
+      ];
+
+      function renderShieldButtons() {
+        const wrap = document.getElementById('shield-buttons');
+        if (!wrap) return;
+        wrap.innerHTML = '';
+
+        shieldsData.forEach(sh => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = state.activeShield === sh.id ? 'btn btn-primary' : 'btn btn-outline';
+          btn.style.padding = '7px 11px';
+          btn.style.fontSize = '12px';
+          btn.textContent = sh.name;
+
+          btn.addEventListener('click', () => {
+            state.activeShield = sh.id;
+            state.testedShields.add(sh.id);
+            const badge = document.getElementById('shield-tested-badge');
+            if (badge) badge.textContent = `${state.testedShields.size} / 5 Shields Tested`;
+
+            document.querySelectorAll('#shield-buttons button').forEach(b => {
+              b.className = b.textContent === sh.name ? 'btn btn-primary' : 'btn btn-outline';
+            });
+
+            const t = document.getElementById('shield-title');
+            const p = document.getElementById('shield-status-pill');
+            const d = document.getElementById('shield-desc');
+            const sc = document.getElementById('shield-science');
+
+            if (t) t.textContent = sh.title;
+            if (p) {
+              p.textContent = 'Rust Protected!';
+              p.className = 'badge badge-emerald';
+            }
+            if (d) d.textContent = sh.desc;
+            if (sc) sc.textContent = sh.science;
+
+            awardXP('shield_' + sh.id, 10, `Tested rust prevention: ${sh.name}`);
+          });
+
+          wrap.appendChild(btn);
+        });
+      }
+
+      document.querySelectorAll('[data-struct]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeStruct = btn.dataset.struct;
+          document.querySelectorAll('[data-struct]').forEach(b => {
+            b.className = b.dataset.struct === state.activeStruct ? 'btn btn-cyan' : 'btn btn-outline';
+          });
+        });
+      });
+
+      function renderShieldCanvas() {
+        if (sCtx && shieldCanvas.width > 0 && shieldCanvas.height > 0) {
+          const w = shieldCanvas.width;
+          const h = shieldCanvas.height;
+          sCtx.clearRect(0, 0, w, h);
+
+          // Coastal Oman / Barka sky & sea backdrop
+          sCtx.fillStyle = '#e0f2fe';
+          sCtx.fillRect(0, 0, w, h - 55);
+          sCtx.fillStyle = '#0284c7';
+          sCtx.fillRect(0, h - 55, w, 25);
+          sCtx.fillStyle = '#fde68a';
+          sCtx.fillRect(0, h - 30, w, 30);
+
+          // Animated humid sea breeze & raindrops
+          const t = performance.now() * 0.06;
+          sCtx.strokeStyle = '#38bdf8';
+          sCtx.lineWidth = 2;
+          for (let i = 0; i < 6; i++) {
+            const rx = ((i * 75 + t) % (w - 40)) + 20;
+            const ry = ((i * 45 + t * 1.4) % (h - 90)) + 25;
+            sCtx.beginPath();
+            sCtx.moveTo(rx, ry);
+            sCtx.lineTo(rx - 4, ry + 10);
+            sCtx.stroke();
+          }
+
+          const cx = w / 2;
+          const cy = h - 75;
+          const shieldObj = shieldsData.find(s => s.id === state.activeShield);
+          const bodyColor = shieldObj ? shieldObj.color : '#64748b';
+
+          // Draw selected structure (Car, Coastal Bridge, or Metal Gate)
+          if (state.activeStruct === 'car') {
+            sCtx.fillStyle = bodyColor;
+            sCtx.beginPath();
+            sCtx.roundRect(cx - 85, cy - 22, 170, 38, 12);
+            sCtx.roundRect(cx - 48, cy - 48, 96, 30, 10);
+            sCtx.fill();
+            // Wheels
+            sCtx.fillStyle = '#0f172a';
+            sCtx.beginPath();
+            sCtx.arc(cx - 50, cy + 18, 16, 0, Math.PI * 2);
+            sCtx.arc(cx + 50, cy + 18, 16, 0, Math.PI * 2);
+            sCtx.fill();
+          } else if (state.activeStruct === 'bridge') {
+            sCtx.fillStyle = bodyColor;
+            sCtx.fillRect(cx - 125, cy - 12, 250, 18);
+            sCtx.fillRect(cx - 95, cy + 6, 22, 38);
+            sCtx.fillRect(cx + 73, cy + 6, 22, 38);
+            sCtx.strokeStyle = bodyColor;
+            sCtx.lineWidth = 5;
+            sCtx.beginPath();
+            sCtx.arc(cx, cy - 12, 85, Math.PI, 0, false);
+            sCtx.stroke();
+          } else {
+            // Metal Gate
+            sCtx.strokeStyle = bodyColor;
+            sCtx.lineWidth = 6;
+            sCtx.strokeRect(cx - 90, cy - 52, 180, 74);
+            for (let gx = -65; gx <= 65; gx += 26) {
+              sCtx.beginPath();
+              sCtx.moveTo(cx + gx, cy - 52);
+              sCtx.lineTo(cx + gx, cy + 22);
+              sCtx.stroke();
+            }
+          }
+
+          // If unprotected ('none'), draw reddish-brown rust spots
+          if (state.activeShield === 'none') {
+            sCtx.fillStyle = 'rgba(194, 65, 12, 0.85)';
+            [[-40, -6], [10, -14], [48, -4], [-15, 4]].forEach(([ox, oy]) => {
+              sCtx.beginPath();
+              sCtx.arc(cx + ox, cy + oy, 9, 0, Math.PI * 2);
+              sCtx.fill();
+            });
+          } else {
+            // Protective glowing aura shield
+            sCtx.strokeStyle = '#10b981';
+            sCtx.lineWidth = 3;
+            sCtx.setLineDash([6, 4]);
+            sCtx.beginPath();
+            sCtx.ellipse(cx, cy - 12, 138, 56, 0, 0, Math.PI * 2);
+            sCtx.stroke();
+            sCtx.setLineDash([]);
+          }
+
+          sCtx.fillStyle = '#0f172a';
+          sCtx.font = 'bold 12px system-ui, sans-serif';
+          sCtx.textAlign = 'center';
+          sCtx.fillText('Coastal Oman / Barka Humid Sea Air & Rain Exposure Test', cx, 22);
+        }
+        requestAnimationFrame(renderShieldCanvas);
+      }
+
+      // Environmental Benefits & Class Presentation Card Generator
+      const envBenefits = [
+        'Reduces metal waste and rusting scrap in local landfills and beaches.',
+        'Saves natural resources because we do not need to mine as much new iron ore.',
+        'Keeps coastal bridges, cars, and school gates strong and safe for people.',
+        'Saves energy and reduces factory pollution needed to manufacture replacement metal.'
+      ];
+
+      function renderEnvBenefits() {
+        const list = document.getElementById('env-benefits-list');
+        if (!list) return;
+        list.innerHTML = '';
+
+        envBenefits.forEach((text, idx) => {
+          const row = document.createElement('label');
+          row.className = 'goal-item' + (state.selectedEnvBenefits.has(idx) ? ' checked' : '');
+          const cb = document.createElement('input');
+          cb.type = 'checkbox';
+          cb.checked = state.selectedEnvBenefits.has(idx);
+          cb.style.marginTop = '3px';
+
+          const sp = document.createElement('span');
+          sp.textContent = text;
+
+          cb.addEventListener('change', () => {
+            if (cb.checked) {
+              state.selectedEnvBenefits.add(idx);
+              row.classList.add('checked');
+            } else {
+              state.selectedEnvBenefits.delete(idx);
+              row.classList.remove('checked');
+            }
+          });
+
+          row.appendChild(cb);
+          row.appendChild(sp);
+          list.appendChild(row);
+        });
+      }
+
+      const btnGenerateSlide = document.getElementById('btn-generate-slide');
+      if (btnGenerateSlide) {
+        btnGenerateSlide.addEventListener('click', () => {
+          const out = document.getElementById('presentation-output');
+          const noteInput = document.getElementById('env-custom-note');
+          const customNote = noteInput && noteInput.value.trim()
+            ? noteInput.value.trim()
+            : 'In Barka and coastal Oman, painting and galvanising metal gates, cars, and bridges blocks humid sea air and rain.';
+
+          const chosen = Array.from(state.selectedEnvBenefits).map(i => `• ${envBenefits[i]}`);
+          if (chosen.length === 0) chosen.push(`• ${envBenefits[0]}`);
+
+          if (out) {
+            out.innerHTML = `
+              <p style="margin-bottom:8px;"><strong>How We Stop Rusting:</strong> We coat iron with paint, oil/grease, zinc (galvanising), or plastic, or keep it dry so water and air cannot touch the metal.</p>
+              <p style="margin-bottom:6px;"><strong>How This Helps Our Local Environment:</strong></p>
+              <div style="margin-bottom:8px;">${chosen.join('<br>')}</div>
+              <p style="background:rgba(255,255,255,0.12);padding:8px 10px;border-radius:8px;color:#fde047;"><strong>Local Example:</strong> ${customNote}</p>
+            `;
+          }
+          awardXP('env_pres_card', 15, 'Generated Class Presentation Card');
+        });
+      }
+
+      // -----------------------------------------------------------------------
+      // TAB 4: 6-QUESTION MULTI-TIER TIMSS ASSESSMENT & CERTIFICATE
+      // -----------------------------------------------------------------------
+      const timssQuiz6 = [
+        {
+          tier: 'Tier 1 • Knowledge & Recall',
+          q: '1. What always happens in a chemical reaction?',
+          options: [
+            'Substances react together to form one or more NEW substances.',
+            'A solid melts into a liquid and stays the exact same substance.'
+          ],
+          correct: 0,
+          explain: 'In a chemical reaction, substances react to form new substances or materials.'
+        },
+        {
+          tier: 'Tier 1 • Knowledge & Recall',
+          q: '2. Which two substances must touch iron for rust to form?',
+          options: [
+            'Water and air',
+            'Dry air only (no water)'
+          ],
+          correct: 0,
+          explain: 'As shown in Jar 1, iron reacts with BOTH water and air to form reddish-brown rust.'
+        },
+        {
+          tier: 'Tier 2 • Application & Investigation',
+          q: '3. Why did the wire wool in Jar 2 (completely covered in water with a sealed lid) NOT rust?',
+          options: [
+            'Because the lid and full water kept air away from the wire wool.',
+            'Because wire wool cannot rust in any kind of water.'
+          ],
+          correct: 0,
+          explain: 'Rusting requires both water and air; Jar 2 had water but no air.'
+        },
+        {
+          tier: 'Tier 2 • Application & Investigation',
+          q: '4. What type of scientific enquiry was used when observing the three wire-wool jars over two days?',
+          options: [
+            'Observing over time',
+            'Pattern seeking in shadows'
+          ],
+          correct: 0,
+          explain: 'Because rusting is slow, scientists observe the jars over time (2 days and 4 days).'
+        },
+        {
+          tier: 'Tier 3 • CER Reasoning (Claim–Evidence–Reasoning)',
+          q: '5. A student melts chocolate and mixes in chopped hazelnuts. Is this a chemical reaction? Choose the best scientific reasoning.',
+          options: [
+            'No — it is a physical process and mixture because no new substance formed and the nuts can be separated out.',
+            'Yes — because mixing two foods together always creates a chemical reaction.'
+          ],
+          correct: 0,
+          explain: 'Both chocolate and nuts remain the exact same substances and can be separated.'
+        },
+        {
+          tier: 'Tier 3 • CER Reasoning (Claim–Evidence–Reasoning)',
+          q: '6. How does painting a metal bridge near the sea in Barka prevent rusting and help the environment?',
+          options: [
+            'Paint blocks water and air from touching the iron, making the bridge last longer and reducing metal waste and mining.',
+            'Paint turns the iron bridge into wood so it never needs repairs.'
+          ],
+          correct: 0,
+          explain: 'Paint stops water and air from reacting with iron, preventing rust damage and saving natural metal resources.'
+        }
+      ];
+
+      function renderTimssQuiz() {
+        const grid = document.getElementById('timss-quiz-grid');
+        if (!grid) return;
+        grid.innerHTML = '';
+
+        timssQuiz6.forEach((item, idx) => {
+          const box = document.createElement('div');
+          box.className = 'sub-box';
+
+          const badge = document.createElement('span');
+          badge.className = 'badge badge-rust';
+          badge.style.display = 'inline-block';
+          badge.style.marginBottom = '6px';
+          badge.textContent = item.tier;
+
+          const qText = document.createElement('div');
+          qText.style.fontSize = '13.5px';
+          qText.style.fontWeight = '800';
+          qText.style.marginBottom = '8px';
+          qText.textContent = item.q;
+
+          const fb = document.createElement('div');
+          fb.style.display = 'none';
+          fb.style.marginTop = '8px';
+          fb.style.fontSize = '12.5px';
+          fb.style.fontWeight = '700';
+          fb.style.padding = '8px 10px';
+          fb.style.borderRadius = '8px';
+
+          box.appendChild(badge);
+          box.appendChild(qText);
+
+          item.options.forEach((opt, optIdx) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn btn-outline';
+            btn.style.width = '100%';
+            btn.style.justifyContent = 'flex-start';
+            btn.style.textAlign = 'left';
+            btn.style.marginBottom = '6px';
+            btn.textContent = opt;
+
+            btn.addEventListener('click', () => {
+              const ok = optIdx === item.correct;
+              fb.style.display = 'block';
+              fb.style.background = ok ? 'var(--emerald-50)' : 'var(--rose-50)';
+              fb.style.color = ok ? 'var(--emerald-800)' : 'var(--rose-700)';
+              fb.textContent = (ok ? 'Correct! ' : 'Try again — ') + item.explain;
+
+              if (ok) {
+                state.quizAnswered[idx] = true;
+                const score = Object.keys(state.quizAnswered).length;
+                const sb = document.getElementById('quiz-score-badge');
+                const cq = document.getElementById('cert-out-quiz');
+                if (sb) sb.textContent = `Score: ${score} / 6`;
+                if (cq) cq.textContent = `${score} / 6`;
+                awardXP('quiz34_' + idx, 15, `Solved TIMSS Question ${idx + 1}`);
+              }
+            });
+
+            box.appendChild(btn);
+          });
+
+          box.appendChild(fb);
+          grid.appendChild(box);
+        });
+      }
+
+      // Traffic Light Self-Assessment & Certificate
+      document.querySelectorAll('[data-tl]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const level = btn.dataset.tl;
+          const messages = {
+            green: 'Green: I get it! I can even explain chemical reactions and rusting to others.',
+            yellow: 'Yellow: I need a little more help.',
+            red: 'Red: I don’t get it. I need a lot of help.'
+          };
+          state.trafficLight = messages[level];
+          const st = document.getElementById('tl-status');
+          if (st) st.textContent = `Self-Reflection Recorded: ${messages[level]}`;
+          awardXP('tl_34', 15, 'Completed Traffic-Light Self-Reflection');
+        });
+      });
+
+      const certNameInput = document.getElementById('cert-name-input');
+      if (certNameInput) {
+        certNameInput.addEventListener('input', (e) => {
+          const out = document.getElementById('cert-out-name');
+          if (out) out.textContent = e.target.value.trim() || 'Altakween Young Scientist';
+        });
+      }
+
+      const certGradeInput = document.getElementById('cert-grade-input');
+      if (certGradeInput) {
+        certGradeInput.addEventListener('input', (e) => {
+          const out = document.getElementById('cert-out-grade');
+          if (out) out.textContent = e.target.value.trim() || 'Grade 4/5';
+        });
+      }
+
+      const certDateEl = document.getElementById('cert-out-date');
+      if (certDateEl) {
+        certDateEl.textContent = new Date().toLocaleDateString('en-GB', {
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric'
+        });
+      }
+
+      const btnPrintCert = document.getElementById('btn-print-cert');
+      if (btnPrintCert) {
+        btnPrintCert.addEventListener('click', () => window.print());
+      }
+
+      // -----------------------------------------------------------------------
+      // CANVAS RESIZING & RESET LAB
+      // -----------------------------------------------------------------------
+      function resizeCanvas(canvas) {
+        if (!canvas || !canvas.parentElement) return;
+        const rect = canvas.parentElement.getBoundingClientRect();
+        if (rect.width > 0 && rect.height > 0) {
+          canvas.width = rect.width;
+          canvas.height = rect.height;
+        }
+      }
+
+      function resizeAllCanvases() {
+        resizeCanvas(chocoCanvas);
+        resizeCanvas(rxCanvas);
+        resizeCanvas(rustCanvas);
+        resizeCanvas(shieldCanvas);
+      }
+
+      const btnResetAll = document.getElementById('btn-reset-all');
+      if (btnResetAll) {
+        btnResetAll.addEventListener('click', () => {
+          state.xp = 0;
+          state.awarded.clear();
+          state.checkedGoals.clear();
+          state.exploredVocab = new Set(['chemical reaction']);
+          state.chocoState = 'solid';
+          state.chocoQDone.clear();
+          state.sortedItems.clear();
+          state.equipChecked.clear();
+          state.jarSetup = { wool: false, labels: false, water1: false, water2lid: false };
+          state.jarPred = null;
+          state.rustDay = 0;
+          state.p65Completed.clear();
+          state.activeShield = 'none';
+          state.testedShields.clear();
+          state.quizAnswered = {};
+
+          const xpEl = document.getElementById('xp-display');
+          const certXpEl = document.getElementById('cert-out-xp');
+          const pctEl = document.getElementById('progress-pct');
+          const fillEl = document.getElementById('progress-fill');
+          if (xpEl) xpEl.textContent = '0 XP';
+          if (certXpEl) certXpEl.textContent = '0 XP';
+          if (pctEl) pctEl.textContent = '0%';
+          if (fillEl) fillEl.style.width = '0%';
+
+          if (rustDaySlider) {
+            rustDaySlider.value = 0;
+            rustDaySlider.disabled = true;
+          }
+          updateRustDay(0);
+          ['btn-setup-wool', 'btn-setup-labels', 'btn-setup-water1', 'btn-setup-water2lid'].forEach(id => {
+            const b = document.getElementById(id);
+            if (b) b.classList.remove('selected');
+          });
+
+          renderGoalsList();
+          renderVocabCards();
+          renderChocoQuestions();
+          selectReaction('concrete');
+          renderSortingChallenge();
+          renderRustEquip();
+          renderQuestionCards(page65Questions, 'page65-questions-grid', 'p65-counter', state.p65Completed, 'p65');
+          renderShieldButtons();
+          renderEnvBenefits();
+          renderTimssQuiz();
+
+          switchTab('tab-1');
+          showToast('All Lesson 3.4 simulations and progress have been reset.');
+        });
+      }
+
+      window.addEventListener('resize', resizeAllCanvases);
+
+      // -----------------------------------------------------------------------
+      // INITIALIZE ALL MODULES & ANIMATION LOOPS
+      // -----------------------------------------------------------------------
+      renderGoalsList();
+      renderVocabCards();
+      renderChocoQuestions();
+      selectReaction('concrete');
+      renderSortingChallenge();
+      renderRustEquip();
+      renderQuestionCards(page65Questions, 'page65-questions-grid', 'p65-counter', state.p65Completed, 'p65');
+      renderShieldButtons();
+      renderEnvBenefits();
+      renderTimssQuiz();
+      resizeAllCanvases();
+
+      renderChocolateCanvas();
+      renderReactionBenchCanvas();
+      renderRustJarsCanvas();
+      renderShieldCanvas();
+    });
+  </script>
+</body>
+</html>
